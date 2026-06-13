@@ -1,0 +1,50 @@
+{
+  "app": {
+    "name": "school-app",
+    "base_url": "http://192.168.0.102:5000/api/v1"
+  },
+  "database": {
+    "provider": "neon",
+    "connection_string_env": "DATABASE_URL"
+  },
+  "auth": {
+    "jwt_secret_env": "JWT_SECRET",
+    "refresh_secret_env": "JWT_REFRESH_SECRET",
+    "access_token_expiry": "15m",
+    "refresh_token_expiry": "7d"
+  },
+  "payments": {
+    "provider": "razorpay",
+    "key_id_env": "RAZORPAY_KEY_ID",
+    "key_secret_env": "RAZORPAY_KEY_SECRET"
+  },
+  "notifications": {
+    "provider": "firebase",
+    "credentials_env": "FIREBASE_SERVICE_ACCOUNT"
+  },
+  "storage": {
+    "provider": "cloudinary",
+    "cloud_name_env": "CLOUDINARY_CLOUD_NAME",
+    "api_key_env": "CLOUDINARY_API_KEY",
+    "api_secret_env": "CLOUDINARY_API_SECRET"
+  },
+  "email": {
+    "provider": "nodemailer",
+    "host_env": "SMTP_HOST",
+    "port_env": "SMTP_PORT",
+    "user_env": "SMTP_USER",
+    "pass_env": "SMTP_PASS",
+    "from_env": "SMTP_FROM"
+  },
+  "sms": {
+    "provider": "twilio",
+    "account_sid_env": "TWILIO_ACCOUNT_SID",
+    "auth_token_env": "TWILIO_AUTH_TOKEN",
+    "phone_env": "TWILIO_PHONE"
+  },
+  "modules": [
+    "auth", "users", "students", "teachers", "mentors",
+    "classes", "attendance", "exams", "fees", "timetable",
+    "assignments", "library", "transport", "notifications", "reports"
+  ]
+}

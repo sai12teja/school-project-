@@ -1,0 +1,20 @@
+import dotenv from 'dotenv';
+dotenv.config({ path: '.env.test' });
+
+process.env.DATABASE_URL = process.env.DATABASE_URL || 'postgresql://test:test@localhost:5432/schoolapp_test';
+process.env.JWT_SECRET = 'test-jwt-secret-32-chars-minimum!!';
+process.env.JWT_REFRESH_SECRET = 'test-refresh-secret-32-chars-min!!';
+process.env.RAZORPAY_KEY_ID = 'rzp_test_dummy';
+process.env.RAZORPAY_KEY_SECRET = 'dummy_secret';
+process.env.FIREBASE_SERVICE_ACCOUNT = '{}';
+process.env.CLOUDINARY_CLOUD_NAME = 'test';
+process.env.CLOUDINARY_API_KEY = '000';
+process.env.CLOUDINARY_API_SECRET = '000';
+process.env.SMTP_HOST = 'localhost';
+process.env.SMTP_PORT = '1025';
+process.env.SMTP_USER = 'test';
+process.env.SMTP_PASS = 'test';
+process.env.SMTP_FROM = 'test@test.com';
+process.env.TWILIO_ACCOUNT_SID = 'AC00000000000000000000000000000000';
+process.env.TWILIO_AUTH_TOKEN = '00000000000000000000000000000000';
+process.env.TWILIO_PHONE = '+10000000000';
